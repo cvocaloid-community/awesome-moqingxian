@@ -7,3 +7,7 @@
 {"at":"2026-12-17T16:32:22Z","action":"issue-open","repo":"cvocaloid-community/awesome-luotianyi","number":2}
 {"at":"2026-12-17T16:32:23Z","action":"issue-open","repo":"luotianyi-dev/stickers-bilibili-chinese-vocaloid","number":3}
 {"at":"2026-12-17T21:12:01Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
+{"at":"2026-12-17T21:50:13Z","action":"exclude","repo":"imsai-sh/awesome-deepseek-harness-plugins","id":1333844474,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:50:16Z","action":"exclude","repo":"llf007/public-apis-cn","id":808060572,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:50:19Z","action":"exclude","repo":"GuoCoder/awesome-html-games","id":1458229715,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:50:33Z","action":"catalog-scan","scanned":137,"queued":2,"excluded":3,"updated":0,"water":"2026-12-17"}
