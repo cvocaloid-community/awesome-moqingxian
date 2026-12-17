@@ -3,3 +3,6 @@
 {"at":"2026-12-17T12:28:57Z","action":"exclude","repo":"1c7/chinese-independent-developer","id":104337773,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T12:29:07Z","action":"exclude","repo":"syydaniel/awesome-code-animation","id":1444262544,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T12:29:15Z","action":"catalog-scan","scanned":102,"queued":2,"excluded":3,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-17T16:32:19Z","action":"radar-scan","scanned":38,"queued":1,"excluded":0,"skipped":37,"watermark":"2026-12-17"}
+{"at":"2026-12-17T16:32:22Z","action":"issue-open","repo":"cvocaloid-community/awesome-luotianyi","number":2}
+{"at":"2026-12-17T16:32:23Z","action":"issue-open","repo":"luotianyi-dev/stickers-bilibili-chinese-vocaloid","number":3}
