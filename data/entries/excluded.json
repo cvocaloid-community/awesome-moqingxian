@@ -1,4 +1,23 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 104337773,
+      "full_name": "1c7/chinese-independent-developer",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 391535360,
+      "full_name": "IceTiki/ruoli-sign-optimization",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1444262544,
+      "full_name": "syydaniel/awesome-code-animation",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    }
+  ]
 }
