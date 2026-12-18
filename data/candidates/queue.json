@@ -28,7 +28,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 4,
+        "url": "https://github.com/cvocaloid-community/awesome-moqingxian/issues/4",
+        "created_at": "2026-12-18"
+      }
     },
     {
       "id": 1450150436,
@@ -36,7 +40,7 @@
       "desc": "洛天依开源生态索引 · A curated index of open-source repositories related to Luo Tianyi (洛天依)",
       "stars": 3,
       "language": "JavaScript",
-      "pushed_at": "2026-12-17T18:29:19Z",
+      "pushed_at": "2026-12-17T22:50:32Z",
       "archived": false,
       "fork": false,
       "score": 65,
@@ -61,7 +65,7 @@
         "topics:weak"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "issue": {
         "number": 2,
         "url": "https://github.com/cvocaloid-community/awesome-moqingxian/issues/2",
@@ -95,7 +99,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 5,
+        "url": "https://github.com/cvocaloid-community/awesome-moqingxian/issues/5",
+        "created_at": "2026-12-18"
+      }
     },
     {
       "id": 442627209,
