@@ -47,3 +47,6 @@
 {"at":"2026-12-20T11:42:25Z","action":"exclude","repo":"zzxso/noel-aurora","id":1504281483,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-20T11:42:25Z","action":"catalog-scan","scanned":105,"queued":0,"excluded":3,"updated":0,"water":"2026-12-20"}
 {"at":"2026-12-20T12:27:35Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-20"}
+{"at":"2026-12-20T16:53:33Z","action":"exclude","repo":"machthiennguyen72237-design/dsh-first-light","id":1504551350,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T16:53:44Z","action":"exclude","repo":"5250-create/xingji-travel","id":1504543379,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T16:53:45Z","action":"catalog-scan","scanned":136,"queued":0,"excluded":2,"updated":0,"water":"2026-12-20"}

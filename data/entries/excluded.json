@@ -8,6 +8,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1504543379,
+      "full_name": "5250-create/xingji-travel",
+      "reason": "empty repository",
+      "at": "2026-12-20"
+    },
+    {
       "id": 1499973160,
       "full_name": "cvocaloid-community/awesome-cvocaloid",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -60,6 +66,12 @@
       "full_name": "llf007/public-apis-cn",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1504551350,
+      "full_name": "machthiennguyen72237-design/dsh-first-light",
+      "reason": "empty repository",
+      "at": "2026-12-20"
     },
     {
       "id": 1502827571,
