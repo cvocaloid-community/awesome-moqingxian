@@ -68,6 +68,18 @@
       "at": "2026-12-19"
     },
     {
+      "id": 1504254607,
+      "full_name": "NoviceD-nhk/BlenderAE",
+      "reason": "empty repository",
+      "at": "2026-12-20"
+    },
+    {
+      "id": 1504262857,
+      "full_name": "orangepyt123456/orangepyt-music",
+      "reason": "empty repository",
+      "at": "2026-12-20"
+    },
+    {
       "id": 1333647836,
       "full_name": "soycodetrail/ai-skills-workshop",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -90,6 +102,12 @@
       "full_name": "xyykmkefke/genart-runtime",
       "reason": "archived",
       "at": "2026-12-18"
+    },
+    {
+      "id": 1504281483,
+      "full_name": "zzxso/noel-aurora",
+      "reason": "empty repository",
+      "at": "2026-12-20"
     }
   ]
 }

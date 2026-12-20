@@ -42,3 +42,7 @@
 {"at":"2026-12-20T00:55:21Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":40,"watermark":"2026-12-20"}
 {"at":"2026-12-20T03:50:47Z","action":"catalog-scan","scanned":133,"queued":0,"excluded":0,"updated":0,"water":"2026-12-20"}
 {"at":"2026-12-20T06:16:30Z","action":"radar-scan","scanned":11,"queued":0,"excluded":0,"skipped":11,"watermark":"2026-12-20"}
+{"at":"2026-12-20T11:42:10Z","action":"exclude","repo":"orangepyt123456/orangepyt-music","id":1504262857,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T11:42:25Z","action":"exclude","repo":"NoviceD-nhk/BlenderAE","id":1504254607,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T11:42:25Z","action":"exclude","repo":"zzxso/noel-aurora","id":1504281483,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T11:42:25Z","action":"catalog-scan","scanned":105,"queued":0,"excluded":3,"updated":0,"water":"2026-12-20"}
