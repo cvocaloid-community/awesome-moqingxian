@@ -14,6 +14,12 @@
       "at": "2026-12-20"
     },
     {
+      "id": 1505740034,
+      "full_name": "bobobo-111/cad-agent",
+      "reason": "empty repository",
+      "at": "2026-12-21"
+    },
+    {
       "id": 1499973160,
       "full_name": "cvocaloid-community/awesome-cvocaloid",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -98,6 +104,12 @@
       "at": "2026-12-20"
     },
     {
+      "id": 1505715688,
+      "full_name": "ShenxuZhang/-web",
+      "reason": "empty repository",
+      "at": "2026-12-21"
+    },
+    {
       "id": 1333647836,
       "full_name": "soycodetrail/ai-skills-workshop",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -108,6 +120,12 @@
       "full_name": "syydaniel/awesome-code-animation",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1421198035,
+      "full_name": "UnderleveledBuilder/awesome-story-skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-21"
     },
     {
       "id": 64724851,
