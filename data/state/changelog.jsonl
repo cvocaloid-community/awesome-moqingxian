@@ -73,3 +73,6 @@
 {"at":"2026-12-22T21:26:44Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-22"}
 {"at":"2026-12-22T22:47:18Z","action":"catalog-scan","scanned":145,"queued":0,"excluded":0,"updated":0,"water":"2026-12-22"}
 {"at":"2026-12-23T02:11:37Z","action":"catalog-scan","scanned":156,"queued":2,"excluded":0,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T02:17:26Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-23"}
+{"at":"2026-12-23T02:17:27Z","action":"issue-open","repo":"hxj720614-bit/vka-gacha","number":6}
+{"at":"2026-12-23T02:17:28Z","action":"issue-open","repo":"cvocaloid-community/awesome-cvocaloid-general","number":7}
