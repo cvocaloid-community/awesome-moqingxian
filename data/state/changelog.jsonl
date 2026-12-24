@@ -96,3 +96,4 @@
 {"at":"2026-12-24T05:01:51Z","action":"exclude","repo":"10086j-lt/ashen-oath","id":1509604280,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-24T05:01:58Z","action":"exclude","repo":"leandroliu0801-sys/minigames","id":1508550650,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-24T05:01:58Z","action":"catalog-scan","scanned":196,"queued":0,"excluded":2,"updated":0,"water":"2026-12-24"}
+{"at":"2026-12-24T10:17:18Z","action":"radar-scan","scanned":22,"queued":0,"excluded":0,"skipped":22,"watermark":"2026-12-24"}
