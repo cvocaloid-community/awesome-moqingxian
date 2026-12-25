@@ -103,3 +103,5 @@
 {"at":"2026-12-24T22:31:24Z","action":"catalog-scan","scanned":182,"queued":0,"excluded":0,"updated":0,"water":"2026-12-24"}
 {"at":"2026-12-24T22:51:06Z","action":"radar-scan","scanned":24,"queued":0,"excluded":0,"skipped":24,"watermark":"2026-12-24"}
 {"at":"2026-12-25T03:03:54Z","action":"radar-scan","scanned":25,"queued":0,"excluded":0,"skipped":25,"watermark":"2026-12-25"}
+{"at":"2026-12-25T04:50:42Z","action":"exclude","repo":"feizhong278-ui/qianyuqibei","id":1510817769,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T04:50:43Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-25"}
