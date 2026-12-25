@@ -112,3 +112,5 @@
 {"at":"2026-12-25T17:43:01Z","action":"radar-scan","scanned":13,"queued":0,"excluded":0,"skipped":13,"watermark":"2026-12-25"}
 {"at":"2026-12-25T22:30:44Z","action":"exclude","repo":"quq430228-netizen/butterfly-effect-simulator","id":1511853635,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-25T22:30:53Z","action":"catalog-scan","scanned":180,"queued":1,"excluded":1,"updated":0,"water":"2026-12-25"}
+{"at":"2026-12-25T22:51:23Z","action":"radar-scan","scanned":15,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-25"}
+{"at":"2026-12-25T22:51:24Z","action":"issue-open","repo":"kun14s/Conts-VSinger","number":8}
