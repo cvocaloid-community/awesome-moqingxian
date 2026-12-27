@@ -122,3 +122,6 @@
 {"at":"2026-12-26T20:52:11Z","action":"radar-scan","scanned":37,"queued":0,"excluded":0,"skipped":35,"watermark":"2026-12-26"}
 {"at":"2026-12-26T21:26:40Z","action":"catalog-scan","scanned":184,"queued":0,"excluded":0,"updated":0,"water":"2026-12-26"}
 {"at":"2026-12-27T00:44:05Z","action":"radar-scan","scanned":37,"queued":0,"excluded":0,"skipped":35,"watermark":"2026-12-27"}
+{"at":"2026-12-27T04:33:49Z","action":"exclude","repo":"0xMomo-NGClubs/muse-six-scenes","id":1513317881,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T04:33:58Z","action":"exclude","repo":"flyfox-game/plane","id":1513235371,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T04:34:01Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":2,"updated":0,"water":"2026-12-27"}
