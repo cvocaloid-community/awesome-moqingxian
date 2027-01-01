@@ -177,3 +177,5 @@
 {"at":"2027-01-01T14:35:06Z","action":"exclude","repo":"asura4code/lucky-draw","id":1520567181,"reason":"empty repository","actor":"automation"}
 {"at":"2027-01-01T14:35:17Z","action":"exclude","repo":"sadsaio/StreamVault","id":1520608496,"reason":"empty repository","actor":"automation"}
 {"at":"2027-01-01T14:35:20Z","action":"catalog-scan","scanned":141,"queued":0,"excluded":2,"updated":0,"water":"2027-01-01"}
+{"at":"2027-01-01T16:44:09Z","action":"exclude","repo":"mcxianyujun/mcxianyujun","id":1520722500,"reason":"empty","actor":"automation"}
+{"at":"2027-01-01T16:44:12Z","action":"radar-scan","scanned":18,"queued":0,"excluded":1,"skipped":17,"watermark":"2027-01-01"}
