@@ -183,3 +183,5 @@
 {"at":"2027-01-01T23:18:10Z","action":"exclude","repo":"sakikoANDyuno/xiaoxiang-music","id":1521048693,"reason":"empty repository","actor":"automation"}
 {"at":"2027-01-01T23:18:10Z","action":"catalog-scan","scanned":168,"queued":0,"excluded":1,"updated":0,"water":"2027-01-01"}
 {"at":"2027-01-02T03:28:18Z","action":"radar-scan","scanned":21,"queued":0,"excluded":0,"skipped":20,"watermark":"2027-01-02"}
+{"at":"2027-01-02T04:59:44Z","action":"exclude","repo":"poemelite/photo-content-organizer","id":1521284974,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-02T04:59:52Z","action":"catalog-scan","scanned":190,"queued":0,"excluded":1,"updated":0,"water":"2027-01-02"}
